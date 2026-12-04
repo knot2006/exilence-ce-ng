@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-beta.5
+
+- Native GPUI desktop UI replacing Tauri/Leptos, with shared `exilence-core` crate.
+- Native minisign-verified auto-updater.
+- Linux system tray, deep-link handler, CSD window chrome, and Wayland blur support.
+- Per-OS release packaging and Windows title bar hit-test fixes.
+
 ## 2.0.0-beta.4
 
 - No more white flash when the app or the net worth overlay opens: both windows start in the app's dark background.
